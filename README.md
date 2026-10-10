@@ -43,10 +43,9 @@ To simulate a network with topology using Cisco Packet Tracer and verify connect
 | PC5              |     |     |     |     |     |     |
 
 ## 🗺️ NETWORK DIAGRAM
+<img width="1920" height="1080" alt="Screenshot (93)" src="https://github.com/user-attachments/assets/feef064c-efff-4b08-8ed6-ca86e76579f5" />
+
 ---
-<img width="1024" height="326" alt="image" src="https://github.com/user-attachments/assets/b1678fb3-30c2-4351-9b61-ee7b524be458" />
-
-
 ## 🧾 BASIC NETWORKING COMMANDS
 
 ## IP Configuration
@@ -73,7 +72,7 @@ C:\> ipconfig /all
 
 ## OUTPUT
 ---
-<img width="1088" height="796" alt="image" src="https://github.com/user-attachments/assets/39cc071d-feae-4f5e-b8a6-f2b7a155daf0" />
+<img width="1920" height="1080" alt="Screenshot (92)" src="https://github.com/user-attachments/assets/bb27188f-c3e2-4f93-a253-1c8d390a79e5" />
 
 ## RESULT
 Thus the computers in same network are able to communicate with each other and the communication between them were verified
