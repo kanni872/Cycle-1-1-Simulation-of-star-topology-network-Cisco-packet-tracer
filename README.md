@@ -35,17 +35,18 @@ To simulate a network with topology using Cisco Packet Tracer and verify connect
 
 | SENDER/RECEIVER | PC0 | PC1 | PC2 | PC3 | PC4 | PC5 |
 |------------------|-----|-----|-----|-----|-----|-----|
-| PC0              |     |     |     |     |     |     |
-| PC1              |     |     |     |     |     |     |
-| PC2              |     |     |     |     |     |     |
-| PC3              |     |     |     |     |     |     |
-| PC4              |     |     |     |     |     |     |
-| PC5              |     |     |     |     |     |     |
+| PC0              |     |  ✓   |     |     |     |     |
+| PC1              |  ✓   |     |     |     |     |     |
+| PC2              |     |     |     |   ✓  |     |     |
+| PC3              |     |     |   ✓  |     |     |     |
+| PC4              |     |     |     |     |     |  ✓   |
+| PC5              |     |     |     |     |   ✓  |     |
 
 ## 🗺️ NETWORK DIAGRAM
-<img width="1920" height="1080" alt="Screenshot (93)" src="https://github.com/user-attachments/assets/feef064c-efff-4b08-8ed6-ca86e76579f5" />
-
 ---
+<img width="1917" height="981" alt="Screenshot 2026-10-10 110323" src="https://github.com/user-attachments/assets/587796cb-a764-469e-b520-255b2f334fa2" />
+
+
 ## 🧾 BASIC NETWORKING COMMANDS
 
 ## IP Configuration
@@ -72,7 +73,7 @@ C:\> ipconfig /all
 
 ## OUTPUT
 ---
-<img width="1920" height="1080" alt="Screenshot (92)" src="https://github.com/user-attachments/assets/bb27188f-c3e2-4f93-a253-1c8d390a79e5" />
+<img width="943" height="987" alt="Screenshot 2026-10-10 110401" src="https://github.com/user-attachments/assets/f3d2b487-05fb-4885-b7fa-01b6bd70753d" />
 
 ## RESULT
 Thus the computers in same network are able to communicate with each other and the communication between them were verified
